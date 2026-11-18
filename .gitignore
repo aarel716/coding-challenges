@@ -1,0 +1,21 @@
+# IntelliJ
+.idea/
+*.iml
+
+# Node.js
+node_modules/
+dist/
+coverage/
+
+# Java
+target/
+build/
+.gradle/
+*.class
+
+# Environment variables
+.env
+.env.local
+
+# macOS
+.DS_Store
